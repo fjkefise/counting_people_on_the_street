@@ -1,0 +1,9 @@
+run_name,conf,det_thresh,max_age,min_hits,iou_thr,n_lines,n_ids
+boosttrack_000.txt,0.7,0.7,25,7,0.35,26722,156
+boosttrack_001.txt,0.7,0.7,30,7,0.35,26723,156
+boosttrack_002.txt,0.7,0.75,25,7,0.35,24045,151
+boosttrack_003.txt,0.7,0.75,30,7,0.35,24024,147
+boosttrack_004.txt,0.75,0.7,25,7,0.35,23660,151
+boosttrack_005.txt,0.75,0.7,30,7,0.35,23663,148
+boosttrack_006.txt,0.75,0.75,25,7,0.35,23660,151
+boosttrack_007.txt,0.75,0.75,30,7,0.35,23663,148
